@@ -1,0 +1,26 @@
+[
+  {
+    "id": "appointment-1776902287389-m73mo5vt",
+    "clientName": "Roberto Aguilar",
+    "phone": "3751111294",
+    "date": "2026-04-23",
+    "time": "01:00 PM",
+    "barberId": "1",
+    "serviceId": "1",
+    "addonIds": [],
+    "totalPrice": 150,
+    "createdAt": "2026-04-22T23:58:07.389Z"
+  },
+  {
+    "id": "appointment-1776903633605-qg9wnr3m",
+    "clientName": "Carlos Aguilar",
+    "phone": "3751111294",
+    "date": "2026-04-24",
+    "time": "12:00 PM",
+    "barberId": "1",
+    "serviceId": "2",
+    "addonIds": [],
+    "totalPrice": 220,
+    "createdAt": "2026-04-23T00:20:33.605Z"
+  }
+]

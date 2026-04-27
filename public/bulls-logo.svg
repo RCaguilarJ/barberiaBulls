@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 320" role="img" aria-labelledby="title desc">
+  <title id="title">Barberstudio Bull's</title>
+  <desc id="desc">Logo ornamental de Barberstudio Bull's en dorado y crema sobre fondo oscuro.</desc>
+  <rect width="640" height="320" rx="24" fill="#121212"/>
+  <g fill="none" stroke="#C9A84C" stroke-width="6" opacity="0.9">
+    <path d="M129 90c14-23 38-35 61-35 20 0 38 7 51 21 14-14 32-21 51-21s37 7 51 21c13-14 31-21 51-21 23 0 47 12 61 35"/>
+    <path d="M109 116h422"/>
+    <path d="M136 236c18 17 36 26 58 26 24 0 44-9 67-28 22 19 44 28 67 28s40-9 58-26"/>
+    <path d="M170 75c0-29 20-50 47-50s47 21 47 50"/>
+    <path d="M376 75c0-29 20-50 47-50s47 21 47 50"/>
+  </g>
+  <g transform="translate(275 28)">
+    <rect x="0" y="0" width="90" height="86" rx="14" fill="#0D0D0D" stroke="#C9A84C" stroke-width="5"/>
+    <rect x="26" y="14" width="38" height="18" rx="7" fill="#C9A84C"/>
+    <rect x="24" y="31" width="42" height="35" rx="10" fill="#F5EDD8"/>
+    <path d="M24 48h42" stroke="#C9A84C" stroke-width="5"/>
+  </g>
+  <text x="320" y="175" text-anchor="middle" fill="#F7F2E5" font-size="86" font-family="'Times New Roman', Georgia, serif" font-weight="700" letter-spacing="1">
+    Barberstudio
+  </text>
+  <text x="320" y="236" text-anchor="middle" fill="#F5EDD8" font-size="54" font-family="'Times New Roman', Georgia, serif" font-weight="700">
+    Bull's
+  </text>
+  <text x="320" y="276" text-anchor="middle" fill="#C9A84C" font-size="28" font-family="Georgia, serif" letter-spacing="14">
+    X
+  </text>
+</svg>
